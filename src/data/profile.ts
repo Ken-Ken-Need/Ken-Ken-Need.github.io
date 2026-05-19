@@ -7,7 +7,7 @@ export const profile: Profile = {
   email: 'kenguo at andrew dot cmu dot edu',
   github: 'https://github.com/Ken-Ken-Need',
   linkedin: 'https://www.linkedin.com/in/ken-ken-need/',
-  resume: '/resume.pdf',
+  resume: `${import.meta.env.BASE_URL}resume.pdf`,
   skills: [
     'Python', 'TypeScript', 'Go', 'C++',
     'React', 'Node.js',
